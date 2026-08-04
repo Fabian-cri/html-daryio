@@ -1,0 +1,195 @@
+body{
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    color: #FFFFFF;
+    background:
+    linear-gradient(rgba(5,5,7,0.72), rgba(5,5,7,0.72)),
+    url(https://img.magnific.com/vector-gratis/lineas-dinamicas-fondo-estilo-papel_23-2149008629.jpg?semt=ais_hybrid&w=740&q=80);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+
+nav{
+    background-color: rgba(45,52,54,0.40) !important;
+    padding: 18px;
+    text-align: center;
+    backdrop-filter: blur(5px);
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin: 15px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover{
+    color: #00cec9;
+}
+
+.contenedor{
+    width: 80%;
+    max-width: 900px;
+    margin: 40px auto;
+    background: rgba(255,255,255,0.40);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+    text-align: center;
+    transition: 0.4s;
+}
+
+.contenedor:hover{
+    transform: scale(1.01);
+}
+
+.card{
+    background: rgba(255,255,255,0.40) !important;
+    border: none !important;
+    border-radius: 15px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align: center;
+    color: #2d3436;
+    margin-top: 20px;
+}
+
+h2{
+    text-align: center;
+    color: #0984e3;
+}
+
+h3{
+    text-align: center;
+    color: #2d3436;
+}
+
+h4{
+    color: #2d3436;
+}
+
+p{
+    color: #2f3640;
+    font-size: 18px;
+    text-align: center;
+}
+
+ul{
+    width: 300px;
+    margin: auto;
+    font-size: 18px;
+    color: #2f3640;
+}
+
+li{
+    margin: 10px 0;
+}
+
+img{
+    
+    border-radius: 15px;
+    box-shadow: 0 0 15px gray;
+    transition: 0.4s;
+
+}
+
+img:hover{
+    transform: scale(1.08);
+}
+
+video{
+    display: block;
+    margin: auto;
+    border-radius: 15px;
+    box-shadow: 0 0 15px gray;
+}
+
+form{
+    width: 400px;
+    margin: 30px auto;
+    background: rgba(255,255,255,0.40);
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 0 15px gray;
+}
+
+input,
+textarea{
+    width: 100%;
+    padding: 10px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-size: 16px;
+}
+
+input[type="submit"]{
+    background-color: #0984e3;
+    color: white;
+    border: none;
+    cursor: pointer;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+input[type="submit"]:hover{
+    background-color: #0652DD;
+}
+
+.boton{
+    display: inline-block;
+    margin-top: 20px;
+    background-color: #0984e3;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.boton:hover{
+    background-color: #0652DD;
+    transform: scale(1.05);
+}
+
+table{
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+}
+
+th{
+    background-color: #0984e3;
+    color: white;
+}
+
+th,
+td{
+    border: 1px solid #ccc;
+    padding: 10px;
+    text-align: center;
+    color: #2f3640;
+}
+
+footer{
+    background-color: rgba(211,218,220,0.40);
+    color: #0984e3 !important;
+    text-align: center;
+    padding: 15px;
+    margin-top: 30px;
+}
+
+footer p{
+    color: black !important;
+}
